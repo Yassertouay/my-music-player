@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SPOTIFYY">
+  <!-- The double Y of SPOTIFYY, joined into one sound-wave line. Stems end at different heights, like level meters. -->
+  <rect width="64" height="64" rx="15" fill="#3FE08F"/>
+  <path d="M13 17 L22.5 31 L32 17 L41.5 31 L51 17 M22.5 31 V49 M41.5 31 V42" fill="none" stroke="#08110C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
